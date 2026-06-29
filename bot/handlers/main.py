@@ -92,29 +92,3 @@ async def back4_handler(callback:CallbackQuery, state: FSMContext):
     await callback.answer()
 
 
-# @dp.callback_query(F.data == "l")
-# async def login_handler(callback: CallbackQuery):
-#     await callback.message.delete()
-#     await callback.message.answer("Login bosildi", reply_markup=reply_button())
-#     await callback.answer()
-
-# @dp.callback_query(F.data == "r")
-# async def register_handler(callback: CallbackQuery, state: FSMContext):
-#     await state.set_state(UserState.username)
-#     await callback.message.answer("Username kiriting: ")
-#     await callback.answer()
-#
-# @dp.message(UserState.username)
-# async def username_handler(message: Message, state: FSMContext):
-#     await state.update_data(username=message.text)
-#     await state.set_state(UserState.password)
-#     await message.answer("Password kiriting:")
-#
-# @dp.message(UserState.password)
-# async def password_handler(message: Message, state: FSMContext):
-#     await state.update_data(password=message.text)
-#     await state.set_state(UserState.region)
-#     await message.answer("Region tanlang:", reply_markup=region_button())
-
-
-
