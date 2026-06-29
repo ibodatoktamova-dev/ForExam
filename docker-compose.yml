@@ -1,0 +1,77 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: forexam_db
+    restart: always
+    environment:
+      POSTGRES_PASSWORD: 1234
+      POSTGRES_DB: postgres
+    ports:
+      - "5436:5432"
+    volumes:
+      - p39bot_pg_data1:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks:
+      - app_network
+
+  bot:
+    build:
+      context: .
+      dockerfile: docker_file_bot/Dockerfile
+    image: forexam_bot:alpine
+    container_name: forexam_con
+    restart: always
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - app_network
+
+  web:
+    build:
+      context: .
+      dockerfile: docker_file_web/Dockerfile
+    image: forexam_web:alpine
+    container_name: forexam_web_con
+    restart: always
+    ports:
+      - "8002:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - app_network
+
+  redis:
+    image: redis:7.4-alpine
+    container_name: redis_server2
+    restart: always
+    ports:
+      - "6381:6379"
+    command: >
+      redis-server 
+      --requirepass MySecurePassword123 
+      --appendonly yes 
+      --loglevel warning
+    volumes:
+      - redis_data3:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "-a", "MySecurePassword123", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - app_network
+
+networks:
+  app_network:
+    driver: bridge
+
+volumes:
+  p39bot_pg_data1:
+    external: true
+  redis_data3:
