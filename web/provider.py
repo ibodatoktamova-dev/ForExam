@@ -49,4 +49,5 @@ class UsernameAndPasswordProvider(AuthProvider):
         request.session.clear()
         return response
 
+print("Hello World")
 
