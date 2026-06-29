@@ -56,11 +56,6 @@ session = Session(engine)
 
 create_tables()
 
-# qry = insert(User).values(name = 'Sanjarbek')
-# qry = update(User).values(name='Alex').where(User.id == 2)
-# qry = delete(User).where(User.id == 1)
-# session.execute(qry)
-# session.commit()
 
 
 
