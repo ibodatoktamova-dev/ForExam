@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-06-29 11:25+0500\n"
-"PO-Revision-Date: 2026-06-29 11:25+0500\n"
+"POT-Creation-Date: 2026-06-29 16:43+0500\n"
+"PO-Revision-Date: 2026-06-29 16:43+0500\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: uz\n"
 "Language-Team: uz <LL@li.org>\n"
@@ -18,20 +18,94 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.18.0\n"
 
-#: bot/buttons/reply.py:19
-msgid "Change language"
-msgstr ""
+#: bot/buttons/inline.py:10
+msgid "Clothes"
+msgstr "Kiyimlar"
 
-#: bot/handlers/main.py:23
+#: bot/buttons/inline.py:11
+msgid "Electronics"
+msgstr "Elektronika"
+
+#: bot/buttons/inline.py:12
+msgid "Food"
+msgstr "Oziq-ovqat"
+
+#: bot/buttons/inline.py:13 bot/buttons/inline.py:24 bot/buttons/inline.py:35
+#: bot/buttons/inline.py:46
+msgid "Back"
+msgstr "Orqaga"
+
+#: bot/buttons/inline.py:22
+msgid "T-shirts"
+msgstr "Fudbolkalar"
+
+#: bot/buttons/inline.py:23
+msgid "Trousers"
+msgstr "Shimlar"
+
+#: bot/buttons/inline.py:33
+msgid "Smartphones"
+msgstr "Smartfonlar"
+
+#: bot/buttons/inline.py:34
+msgid "Laptops"
+msgstr "Noutbuklar"
+
+#: bot/buttons/inline.py:44
+msgid "Bakery"
+msgstr "Non mahsulotlari"
+
+#: bot/buttons/inline.py:45
+msgid "Desserts"
+msgstr "Shirinliklar"
+
+#: bot/buttons/reply.py:18
+msgid "Change language"
+msgstr "Tilni o'zgartirish"
+
+#: bot/buttons/reply.py:19
+msgid "Products"
+msgstr "Mahsulotlar bo'limi"
+
+#: bot/buttons/reply.py:20
+msgid "Contact with us"
+msgstr "Biz bilan bog'laning"
+
+#: bot/handlers/main.py:24
 #, python-brace-format
 msgid "Hello, {}!"
-msgstr ""
+msgstr "Salom, {}!"
 
-#: bot/handlers/main.py:30
+#: bot/handlers/main.py:31
 msgid "Choose current language edit"
-msgstr ""
+msgstr "Tilni tanlang"
 
 #: bot/handlers/main.py:42
 msgid "Language successfully changed!"
-msgstr ""
+msgstr "Til muvaffaqiyatli o'zgartirildi!"
+
+#: bot/handlers/main.py:46 bot/handlers/main.py:79 bot/handlers/main.py:85
+#: bot/handlers/main.py:91
+msgid "Products button: "
+msgstr "Mahsulotlat buttoni: "
+
+#: bot/handlers/main.py:50
+msgid "Our phone number:  +998711234567, Email: ouremail1@gmail.com "
+msgstr "Bizning telefon raqam:  +998711234567, Email: ouremail1@gmail.com"
+
+#: bot/handlers/main.py:55
+msgid "Clothes button: "
+msgstr "Kiyimlar buttoni: "
+
+#: bot/handlers/main.py:61
+msgid "Electronics button: "
+msgstr "Elektronika buttoni: "
+
+#: bot/handlers/main.py:67
+msgid "Food button: "
+msgstr "Oziq-ovqat buttoni: "
+
+#: bot/handlers/main.py:73
+msgid "Main menu: "
+msgstr "Asosiy menu: "
 

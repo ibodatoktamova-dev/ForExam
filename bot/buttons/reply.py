@@ -6,8 +6,7 @@ def lang_btn():
     rkb = ReplyKeyboardBuilder()
     rkb.add(*[
         KeyboardButton(text="Uzbek"),
-        KeyboardButton(text="English"),
-        KeyboardButton(text="Russian")
+        KeyboardButton(text="English")
     ])
     rkb.adjust(3)
     return rkb.as_markup(resize_keyboard=True)
@@ -16,9 +15,11 @@ def lang_btn():
 def menu_btn():
     rkb = ReplyKeyboardBuilder()
     rkb.add(*[
-        KeyboardButton(text=_("Change language"))
+        KeyboardButton(text=_("Change language")),
+        KeyboardButton(text=_("Products")),
+        KeyboardButton(text=_("Contact with us"))
     ])
-    rkb.adjust(1)
+    rkb.adjust(1,1,1)
     return rkb.as_markup(resize_keyboard=True)
 
 
